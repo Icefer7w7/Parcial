@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SQL Operations</title>
+</head>
+
+<body>
+  <div>
+    <h1>SQL Operations</h1>
+
+    <!-- ========== TALENT ========== -->
+    <h2>Talent</h2>
+
+    <section>
+      <h3>Registrar Candidato (POST)</h3>
+      <label for="skill">Skill:</label><br>
+      <input type="text" id="skill" name="skill" required><br><br>
+
+      <label for="certification">Certification:</label><br>
+      <input type="text" id="certification" name="certification" required><br><br>
+
+      <label for="status">Status:</label><br>
+      <input type="text" id="status" name="status" required><br><br>
+
+      <button id="postBtn">Send</button>
+      <p id="postSqlResult"></p>
+    </section>
+
+    <section>
+      <h3>Get All Talent</h3>
+      <button id="getAllBtn">Get All</button>
+      <ul id="getAllResult"></ul>
+    </section>
+
+    <section>
+      <h3>Get Talent by ID</h3>
+      <label for="id">id:</label><br>
+      <input type="text" id="id" name="id" required><br><br>
+      <button id="getOneBtn">Send</button>
+      <ul id="getOneResult"></ul>
+    </section>
+
+    <hr>
+
+    <!-- ========== JOB ========== -->
+    <h2>Job</h2>
+
+    <section>
+      <h3>Registrar Job (POST)</h3>
+      <label for="jobName">Name:</label><br>
+      <input type="text" id="jobName" name="jobName" required><br><br>
+
+      <label for="jobOffer">Offer:</label><br>
+      <input type="text" id="jobOffer" name="jobOffer" required><br><br>
+
+      <button id="postJobBtn">Send</button>
+      <p id="postJobResult"></p>
+    </section>
+
+    <section>
+      <h3>Get All Jobs</h3>
+      <button id="getAllJobBtn">Get All</button>
+      <ul id="getAllJobResult"></ul>
+    </section>
+
+    <section>
+      <h3>Get Job by ID</h3>
+      <label for="jobId">id:</label><br>
+      <input type="text" id="jobId" name="jobId" required><br><br>
+      <button id="getOneJobBtn">Send</button>
+      <ul id="getOneJobResult"></ul>
+    </section>
+
+  </div>
+
+  <script src="./js/sql.js"></script>
+</body>
+
+</html>
